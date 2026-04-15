@@ -1,0 +1,28 @@
+# Build output
+**/bin/
+**/obj/
+
+# Git
+.git/
+.gitignore
+
+# IDE folders
+.vs/
+.vscode/
+.idea/
+
+# Docker files themselves
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# User-specific files
+*.user
+*.suo
